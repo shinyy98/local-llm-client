@@ -1,0 +1,39 @@
+
+{
+  "version": "1.0.0",
+  "defaults": {
+    "api_key": "your-api-key-here",
+    "timeout": 30.0,
+    "max_retries": 3
+  },
+  "models": {
+    "qwen3_instruct": {
+      "description": "通义千问3指令跟随模型",
+      "model_type": "TEXT",
+      "base_url": "http://localhost:8000/v1",
+      "model": "Qwen3-7B-Instruct",
+      "api_key": null
+    },
+    "qwen3_vl": {
+      "description": "通义千问3多模态模型",
+      "model_type": "MULTIMODAL",
+      "base_url": "http://localhost:8001/v1",
+      "model": "Qwen3-VL-7B-Instruct",
+      "api_key": null
+    },
+    "bge_embedding": {
+      "description": "BGE嵌入模型",
+      "model_type": "EMBEDDING",
+      "base_url": "http://localhost:8002/v1",
+      "model": "BGE-M3",
+      "api_key": null
+    },
+    "bge_reranker": {
+      "description": "BGE重排序模型",
+      "model_type": "RERANKER",
+      "base_url": "http://localhost:8003/v1",
+      "model": "BGE-Reranker",
+      "api_key": null
+    }
+  }
+}

@@ -1,0 +1,55 @@
+# ================================
+# 针对 local-llm-client 项目的 .gitignore
+# ================================
+
+# Python 生成的字节码和缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境目录 (Virtual Environment)
+# 根据您使用的工具，可能是以下任一目录名
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Python 打包和发布产物
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 本地配置文件（切勿提交含真实密钥的配置！）
+# 保留 model_config.json 模板，但忽略个人修改或含真实密钥的副本
+my_config.json
+config_*.json
+secrets.json
+*.env
+.env.local
+
+# 日志文件
+*.log
+
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+Desktop.ini
+
+# IDE 和编辑器配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 测试相关的缓存和输出
+.pytest_cache/
+.coverage
+htmlcov/
