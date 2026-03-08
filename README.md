@@ -197,5 +197,3 @@ call_model 通过 get_model_info 得知 model_type 为 "MULTIMODAL"
         ↓
 将结果返回给用户
 ```
-
-这个设计通过 `call_model`方法提供了一个**外观模式（Facade）**，隐藏了不同模型类型调用的复杂性，使得用户可以通过一个统一的接口访问所有功能，同时保留了直接调用专用方法的灵活性。
